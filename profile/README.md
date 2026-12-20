@@ -1,58 +1,75 @@
-<div align="center">
+ <div align="center">
 
-# Limitless Music Group
+# LMG Core
 
-**We're innovating the music industry, one artist at a time.**
+**Building the infrastructure behind the future of music.**
+
+*Technology. Music. Opportunity.*
 
 </div>
 
 ---
 
-## 👋 Who we are
+## 👋 Who We Are
 
-Limitless Music Group (LMG) builds software for the people who make music happen. Our goal is simple: give every artist, manager and label the same tools the majors use, without the gatekeeping.
+**LMG Core** is a music technology company building software, infrastructure, and business solutions for the modern music industry.
 
-Together with our sister company, **Limitless Music Publishing Group (LMPG)**, we support artists across recording, distribution and global publishing.
+Our mission is to empower independent artists, managers, record labels, publishers, and industry partners with the technology and resources they need to operate, grow, and succeed.
 
-## 🎛️ What we're building
+We believe the future of music should be built on accessible technology, transparent business practices, and opportunities without limitations.
 
-### LMG Core
+Through our ecosystem of products and services, we're bringing the business of music together under one connected infrastructure.
 
-**LMG Core** is a music management platform for everyone, from independent solo artists to major label groups. It brings the business of music into one place:
+## 🎛️ Our Ecosystem
 
-- 💿 **Catalogue**: releases, tracks and metadata, organised and ready to ship
-- 🎤 **Artists**: rosters, profiles and the team around each artist
-- 🌍 **Distribution**: deliver to streaming partners and track what actually went live
-- 💸 **Royalties**: clear reporting on what was earned and where
-- 🤝 **Partners**: a dedicated portal for DSP partners to onboard and resolve delivery issues
-- 📱 **Everywhere**: on the web and on mobile
+### LMG Core Platform
 
-## 🛠️ How we build
+Our flagship music management platform brings the essential operations of the music business into one unified environment.
 
-We're a team of builders, music lovers and industry people working side by side.
+- 💿 **Catalogue Management:** Organize releases, recordings, tracks, metadata, and intellectual property.
+- 🎤 **Artist Management:** Manage artist profiles, rosters, teams, and professional relationships.
+- 🌍 **Distribution Infrastructure:** Manage music deliveries, streaming partners, and distribution operations.
+- 💸 **Royalty Management:** Centralize royalty reporting, earnings, and financial visibility.
+- 🤝 **Partner Ecosystem:** Provide dedicated tools and portals for DSPs and industry partners.
+- 📱 **Cross-Platform Experience:** Access the ecosystem through modern web and mobile applications.
 
-- 🎧 **Artist first**: every feature starts with a real problem artists and their teams face
-- 🤝 **Collaborative**: engineering, design and music business teams build together, not in silos
-- 🔍 **Quality and trust**: we treat artists' catalogues and earnings with the care they deserve
-- 🚀 **Always improving**: we listen, learn and ship improvements continuously
+### Beyond the Platform
 
-## 🤝 Get involved
+LMG Core is more than a software platform. We're building an interconnected ecosystem designed to support the operational, technological, and commercial needs of the music industry.
 
-- 🎶 **Artists and labels**: interested in LMG Core? Reach out to [our team](https://lmgcore.com/contact).
-- 💼 **DSPs and partners**: want to receive deliveries from LMG Core? Get in touch through [partner onboarding](https://partners.lmgcore.com).
-- 🐛 **Found an issue?** Let us know through our [contact page](https://lmgcore.com/contact).
+Our long-term vision extends across music technology, publishing, distribution, analytics, and industry infrastructure.
+
+## 🛠️ How We Build
+
+We approach technology with the same level of intention that the music industry demands.
+
+- 🎧 **Artist-Centered:** We build around the real needs of artists and the teams supporting them.
+- 🏗️ **Infrastructure First:** We prioritize scalable, reliable, and secure foundations.
+- 🤝 **Collaborative:** Engineering, product, operations, and music industry professionals work together.
+- 🔒 **Trust & Accountability:** We treat intellectual property, business data, and financial information with care.
+- 🚀 **Continuous Innovation:** We continuously evaluate, improve, and expand our technology.
+
+## 🤝 Get Involved
+
+We're always interested in connecting with artists, labels, publishers, developers, and industry partners who share our vision.
+
+- 🎶 **Artists & Labels:** Explore our ecosystem at [lmgcore.com](https://lmgcore.com).
+- 💼 **Industry Partners:** Connect with us about partnership opportunities.
+- 🐛 **Developers:** Explore our repositories, contribute to projects, and help build the future of music technology.
+- ✉️ **General Inquiries:** [Contact our team](https://lmgcore.com/contact).
 
 ## 🔗 Links
 
-- 🌐 **Website**: [limitlessmusic.com](https://limitlessmusic.com)
-- 📰 **Blog and press**: [limitlessmusic.com/blog](https://limitlessmusic.com/blog)
-- 🆘 **Support**: [limitlessmusic.com/support](https://limitlessmusic.com/support)
-- ✉️ **Contact**: [limitlessmusic.com/contact](https://limitlessmusic.com/contact)
+- 🌐 **Website:** [lmgcore.com](https://lmgcore.com)
+- 📰 **News & Updates:** [lmgcore.com/blog](https://lmgcore.com/blog)
+- 🆘 **Support:** [lmgcore.com/support](https://lmgcore.com/support)
+- ✉️ **Contact:** [lmgcore.com/contact](https://lmgcore.com/contact)
+- 💻 **GitHub:** [github.com/lmgcore](https://github.com/lmgcore)
 
 ---
 
 <div align="center">
 
-<sub>Made with ❤️ for artists everywhere · © Limitless Music Group</sub>
+<sub>Building the infrastructure behind the future of music. · © LMG Core</sub>
 
 </div>

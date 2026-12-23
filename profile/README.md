@@ -61,8 +61,8 @@ We're always interested in connecting with artists, labels, publishers, develope
 ## 🔗 Links
 
 - 🌐 **Website:** [lmgcore.com](https://lmgcore.com)
-- 📰 **News & Updates:** [lmgcore.com/blog](https://lmgcore.com/blog)
-- 🆘 **Support:** [lmgcore.com/support](https://lmgcore.com/support)
+- 📰 **News & Updates:** [blog.lmgcore.com](https://blog.lmgcore.com)
+- 📚 **Documentation:** [docs.lmgcore.com](https://docs.lmgcore.com)
 - ✉️ **Contact:** [lmgcore.com/contact](https://lmgcore.com/contact)
 - 💻 **GitHub:** [github.com/lmgcore](https://github.com/lmgcore)
 
